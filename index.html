@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel agency</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <nav>
+      <div class="nav_header">
+        <div class="nav_logo">
+          <a href="#" class="logo">Travel <span>Dream</span></a>
+        </div>
+
+        <div class="nav-menu-btn" id="meun-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+
+      <div>
+        <ul class="nav_links" id="nav_links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#destination">Destinations</a></li>
+          <li><a href="#package">Packages</a></li>
+          <li><a href="#client">Clients</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="header" id="header">
+      <div class="section_container header_container">
+        <h1>TRAVELLER <br /><span>FOR LIFE.</span></h1>
+        <p>Live your best moments</p>
+        <form action="">
+          <div class="input_group">
+            <span><i class="ri-map-2-fill"></i></span>
+            <input type="text" placeholder="Where are you going?" />
+          </div>
+
+          <div class="input_group">
+            <span><i class="ri-map-pin-2-fill"></i></span>
+            <input type="text" placeholder="Location" />
+          </div>
+
+          <div class="input_group">
+            <span><i class="ri-list-ordered-2"></i></span>
+            <input type="text" placeholder="Tour type" />
+          </div>
+
+          <div class="input_group">
+            <button class="btn">Search</button>
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <section class="section_container feature_container" id="Service">
+      <div class="feature_card">
+        <img src="image/ticket.webp" alt="feature" />
+        <div>
+          <h4>Best Destinations</h4>
+          <p>Discover the most breathetaking places around the globe.</p>
+        </div>
+      </div>
+
+      <div class="feature_card">
+        <img
+          src="image/price.avif
+        "
+          alt="feature"
+        />
+        <div>
+          <h4>Best Price Guaranteed</h4>
+          <p>Enjoy unbeatable prices on every trip you book.</p>
+        </div>
+      </div>
+
+      <div class="feature_card">
+        <img src="image/booking.avif" alt="feature" />
+        <div>
+          <h4>Instant Booking</h4>
+          <p>Secure your dream vacation with a click.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination" id="destination">
+      <div class="section_container destination_container">
+        <h2 class="section_header">Top Destinations</h2>
+        <p class="section_description">
+          Find out what are the best destinations in the world
+        </p>
+
+        <div class="destination_grid">
+          <div class="destination_card">
+            <img src="image/Ha long bay, Vietnam.avif" alt="" />
+            <div class="destination_content">Ha Long Bay</div>
+          </div>
+
+          <div class="destination_card">
+            <img src="image/Santorini.avif" alt="" />
+            <div class="destination_content">Santorini</div>
+          </div>
+
+          <div class="destination_card">
+            <img src="image/Maldives.jpg" alt="" />
+            <div class="destination_content">Maldives</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="discount">
+      <div class="section_container discount_container">
+        <h2>
+          Get upto 60% discount <br />
+          <span>by joining us before summer</span>
+        </h2>
+        <div class="discount_btn">
+          <button class="btn">Join Us</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_container package_container" id="package">
+      <h2 class="section_header">Featured packages</h2>
+      <p class="section_description">
+        We will help you find the trip that's perfect for you!
+      </p>
+
+      <div class="package_grid">
+        <div class="package_card">
+          <img src="image/Thailand.jpg" alt="" />
+          <div class="package_card_details">
+            <h4>Thailand City Tour</h4>
+            <p>
+              Explore the vibrant culture and stunning landscapes of Thailand
+              bustling cities.
+            </p>
+            <div class="package_btn">
+              <div class="btn">Book Now</div>
+              <h3>$130</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="package_card">
+          <img src="image/laos.avif" alt="" style="height: 250px" />
+          <div class="package_card_details">
+            <h4>Laos City Tour</h4>
+            <p>
+              Imerse yourself with the rich culture and stunning landscape of
+              Laos.
+            </p>
+            <div class="package_btn">
+              <div class="btn">Book Now</div>
+              <h3>$150</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="package_card">
+          <img src="image/singapore.webp" alt="" />
+          <div class="package_card_details">
+            <h4>Singapore City Tour</h4>
+            <p>
+              Explore the vibrant culture and stunning landscapes of Singapore
+              bustling cities.
+            </p>
+            <div class="package_btn">
+              <div class="btn">Book Now</div>
+              <h3>$110</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_container Client_container" id="client">
+      <h2 class="section_header">Client Reviews</h2>
+      <p>We have many happy custmer who booked holidays with us</p>
+
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="image/client5.jpg" alt="" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                The instant booking feature is a game-changer. I secured my
+                dream vacation to ball in minutes!
+              </p>
+              <h4>John kelvin</h4>
+              <h5>Software Engineer</h5>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="image/client4.jpg" alt="" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                TravelDream made my vacation planning effortless and their best
+                price guarantee really delivered!
+              </p>
+              <h4>John kelvin</h4>
+              <h5>Software Engineer</h5>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="image/client3.jpg" alt="" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                TravelDream offers an unbeatable combination of great top
+                customer service. Highly recommended!
+              </p>
+              <h4>David kings</h4>
+              <h5>Bank Manager</h5>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="image/client2.jpg" alt="" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Booking with TravelDream was a breeze. Their user-friendly
+                interface and instant confirmantion saved me so much time
+              </p>
+              <h4>Tolu Yemi</h4>
+              <h5>Accountant</h5>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="image/client1.jpg" alt="" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                From booking to travel, every step was seamless. TravelDream
+                truly makes travel dreams come true!
+              </p>
+              <h4>josh Okon</h4>
+              <h5>Tester</h5>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <section class="subscribe">
+      <div class="section_container subscribe_container">
+        <h2>Subscribe to our newsletter for updates</h2>
+        <div>
+          <p>For the best recommendation of your. Please subscribe us.</p>
+          <form action="/">
+            <input type="text" placeholder="Enter Your Email Here" />
+            <button class="btn">SUBSCRIBE</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section_container footer_container">
+        <div class="footer_col">
+          <div class="foter_logo">
+            <a href="#" class="logo">Travel<span>Dream</span></a>
+          </div>
+          <p>
+            Explore the world's best destination, enjoy unbeatunable prices, and
+            book your perfect getaway instantly.
+          </p>
+          <h4>CONNECT WITH US</h4>
+          <ul class="footer_socials">
+            <li>
+              <a href=""><i class="ri-twitter-fill"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="ri-google-fill"></i></a>
+            </li>
+            <li>
+              <a href=""><i class="ri-linkedin-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4>QUICK LINKS</h4>
+          <ul class="footer_links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4>DESTINATIONS</h4>
+          <ul class="footer_links">
+            <li><a href="#">China</a></li>
+            <li><a href="#">Venezula</a></li>
+            <li><a href="#">Brazil</a></li>
+            <li><a href="#">Australia</a></li>
+            <li><a href="#">London</a></li>
+          </ul>
+        </div>
+
+        <div class="footer_col">
+          <h4>OUR ACTIVITIES</h4>
+          <ul class="footer_links">
+            <li><a href="#">Trekking</a></li>
+            <li><a href="#">Peak Climbing</a></li>
+            <li><a href="#">Biking</a></li>
+            <li><a href="#">River Rafting</a></li>
+            <li><a href="#">Cultural Tour</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bar">
+        &copy; 2024 Web Design Mastery. All right reserved.
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
